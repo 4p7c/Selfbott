@@ -259,4 +259,4 @@ client.on('messageCreate', (message) => {
 client.on('error', error => console.error('❌ خطأ في Self-Bot:', error));
 process.on('unhandledRejection', error => console.error('❌ خطأ غير معالج:', error));
 
-client.login('ODU4NTgxMDU5MDM2NjQzMzQ4.GHu2_D.mMEw7mpbxkYHpj67pEhL9YKQDKIUELdLgQ-MVI');
+client.login('.GHu2_D.mMEw7mpbxkYHpj67pEhL9YKQDKIUELdLgQ-MVI');
